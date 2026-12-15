@@ -31,7 +31,7 @@
 | Custom rubric weights | — | ✅ |
 | CSV / JSON export, shareable critique links | — | ✅ |
 
-Pro is unlocked with an OpenX Pro key. Keys are validated against the Lemon Squeezy test store in this build.
+Pro is unlocked with an MGL Pro key. Keys are validated against the Lemon Squeezy test store in this build.
 
 ## How to use
 
@@ -57,7 +57,7 @@ Single-file, zero-dependency, vanilla JS + Canvas 2D. The analysis engine is mod
 
 ## Support
 
-Built in the open by the [OpenX](https://openx-mo.vercel.app/) series. If Critique Mo saved your poster, you can support the next build:
+Built in the open by the [Mountain Grey Lab](https://openx-mo.vercel.app/) series. If Critique Mo saved your poster, you can support the next build:
 
 **[Buy Me a Coffee — @whynotartmoney](https://buymeacoffee.com/whynotartmoney)**
 
