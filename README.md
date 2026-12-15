@@ -1,4 +1,4 @@
-# Critique Mo — Pocket Design Critic
+# Critique — Pocket Design Critic
 
 **Upload any design and get an instant, honest design-health score.** Critique Mo reads your pixels — contrast, colour harmony, balance, whitespace and focus — and hands back a 0–100 score, a grade, a radar chart, the extracted palette and plain-language fixes. No AI, no server, no taste judgement: just maths, in your browser.
 
