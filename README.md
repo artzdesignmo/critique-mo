@@ -1,10 +1,10 @@
 # Critique — Pocket Design Critic
 
-**Upload any design and get an instant, honest design-health score.** Critique Mo reads your pixels — contrast, colour harmony, balance, whitespace and focus — and hands back a 0–100 score, a grade, a radar chart, the extracted palette and plain-language fixes. No AI, no server, no taste judgement: just maths, in your browser.
+**Upload any design and get an instant, honest design-health score.** Critique reads your pixels — contrast, colour harmony, balance, whitespace and focus — and hands back a 0–100 score, a grade, a radar chart, the extracted palette and plain-language fixes. No AI, no server, no taste judgement: just maths, in your browser.
 
 > **Try it:** https://openx-mo.vercel.app/critique-mo/
 
-![Critique Mo — Bold Type poster scores 85/A](screenshot.png)
+![Critique — Bold Type poster scores 85/A](screenshot.png)
 
 ## What it does
 
@@ -57,7 +57,7 @@ Single-file, zero-dependency, vanilla JS + Canvas 2D. The analysis engine is mod
 
 ## Support
 
-Built in the open by the [Mountain Grey Lab](https://openx-mo.vercel.app/) series. If Critique Mo saved your poster, you can support the next build:
+Built in the open by the [Mountain Grey Lab](https://openx-mo.vercel.app/) series. If Critique saved your poster, you can support the next build:
 
 **[Buy Me a Coffee — @whynotartmoney](https://buymeacoffee.com/whynotartmoney)**
 
